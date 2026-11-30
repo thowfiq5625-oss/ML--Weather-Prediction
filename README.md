@@ -1,5 +1,5 @@
 ## EXP-10 Implementation of Random Forest Algorithm for Weather Prediction
-## NAME: MOHAMED THOUFIQ THANEES AHAMEDM
+## NAME: MOHAMED THOUFIQ THANEES AHAMED M
 ## REG.NO: 212224060154
 ## AIM:
 To write a program to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data using Random Forest Algorithm.
